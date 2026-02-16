@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Munisai - Full-stack Developer</title>
+  <link rel="icon" href="images/Logo.png">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header role="banner">
+    <nav role="navigation" aria-label="Main menu">
+      <div class="logo" aria-label="Home">MB</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger" aria-label="Toggle menu" tabindex="0">
+        <div class="line line1"></div>
+        <div class="line line2"></div>
+        <div class="line line3"></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1 class="animate-top">Hi, I'm Munisai Beeraka</h1>
+      <p class="animate-left">Full Stack Developer specializing in Java, Spring Boot, and React, building responsive and
+        scalable web applications.</p>
+      <a href="#projects" class="btn animate-bottom">View My Work</a>
+    </section>
+
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img src="images/Gemini_Generated_Image_dc2zfadc2zfadc2z.png"
+          alt="Profile photo of Your Name, front-end developer">
+        <div class="about-text">
+          <p>-> Detail-oriented Full Stack Developer with a strong foundation in Java, Spring Boot, and React, focused
+            on building responsive and scalable web applications.</p>
+          <p>-> Skilled in backend development, REST APIs, and database management using MySQL and MongoDB, with
+            knowledge of secure authentication mechanisms.</p>
+          <p>-> Committed to writing clean, maintainable code and collaborating effectively in team environments to
+            deliver reliable software solutions.</p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>MySQL</li>
+        <li>Java</li>
+        <li>MongoDB</li>
+        <li>Spring Boot (Basics)</li>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>React Js (Basics)</li>
+      </ul>
+    </section>
+
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <div class="project-icon">🚀</div>
+          <div class="card-content">
+            <h3>Trello-Style Kanban</h3>
+            <p>React-based Kanban app with task creation, drag-drop workflow, theme switching, responsive design,
+              LocalStorage persistence.</p>
+            <a href="https://github.com/MunisaiBeeraka/Trello-Clone-Application" target="_blank" class="btn">GitHub Link</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">🔐</div>
+          <div class="card-content">
+            <h3>OTP Authentication</h3>
+            <p>Spring Boot secure auth system with credential validation, email OTP verification, session protection,
+              time-bound access control.</p>
+            <a href="https://github.com/MunisaiBeeraka/OTP-Based-Authentication" class="btn">GitHub Link</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">🌡️</div>
+          <div class="card-content">
+            <h3>IoT Air Quality Monitor</h3>
+            <p>NodeMCU IoT solution tracking CO₂, smoke, temperature, humidity for real-time environmental monitoring
+              and safety analysis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div id="contact-form" class="contact-container" role="form" aria-label="Contact form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" aria-required="true">
+          <span class="error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" aria-required="true">
+          <span class="error" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" aria-required="true"></textarea>
+          <span class="error" aria-live="polite"></span>
+        </div>
+        <button type="button" id="submit-btn" class="btn">Send Message</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 Munisai Beeraka. All rights reserved. | Bangalore, Karnataka, India</p>
+    <div class="social-links">
+      <a href="https://github.com/MunisaiBeeraka" target="_blank" aria-label="GitHub"><img src="images/githubLogo.png" alt="GitHub"></a>
+      <a href="https://www.linkedin.com/in/munisai-beeraka-137188356/" target="_blank" aria-label="LinkedIn"><img src="images/LinkedInLogo.png" alt="LinkedIn"></a>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js"></script>
+</body>
+
+</html>
